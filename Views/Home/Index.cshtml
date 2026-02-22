@@ -1,0 +1,136 @@
+@{{
+    ViewData["Title"] = "ToyStore";
+}}
+
+<style>
+  #promoCarousel .carousel-item img {{ height: 420px; object-fit: cover; }}
+  .card-img-top {{ height: 200px; object-fit: cover; }}
+</style>
+
+<div class="container mt-5">
+    <h1 class="mb-4">Kampanyalar</h1>
+    <div class="container mt-4">
+        <div id="promoCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slayt 1"></button>
+                <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="1" aria-label="Slayt 2"></button>
+                <button type="button" data-bs-target="#promoCarousel" data-bs-slide-to="2" aria-label="Slayt 3"></button>
+            </div>
+
+            <div class="carousel-inner rounded-4 overflow-hidden">
+
+                <div class="carousel-item active">
+                    <img src="/images/toystore/banner1.jpg" class="d-block w-100" alt="İndirim">
+                    <div class="carousel-caption text-start">
+                        <h2 class="fw-bold">İndirim</h2>
+                        <p class="mb-3">Seçili ürünlerde %40'a varan fırsatlar</p>
+                        <a class="btn btn-primary rounded-pill" href="#products">Ürünlere Git</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="/images/toystore/banner2.jpg" class="d-block w-100" alt="Yeni Gelenler">
+                    <div class="carousel-caption text-start">
+                        <h2 class="fw-bold">Yeni Gelenler</h2>
+                        <p class="mb-3">Bu haftanın yeni oyuncakları</p>
+                        <a class="btn btn-light rounded-pill" href="#products">Keşfet</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="/images/toystore/banner3.jpg" class="d-block w-100" alt="Çok Satanlar">
+                    <div class="carousel-caption text-start">
+                        <h2 class="fw-bold">Çok Satanlar</h2>
+                        <p class="mb-3">Şu an en sevilen ürünler</p>
+                        <a class="btn btn-outline-light rounded-pill" href="#products">Listeyi Gör</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#promoCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Önceki</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#promoCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Sonraki</span>
+            </button>
+
+        </div>
+    </div>
+
+    <div id="products" class="container mt-5">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 rounded-4">
+                    <img src="/images/toystore/product1.jpg" class="card-img-top rounded-top-4" alt="Renkli Yapı Blokları Oyun Evi & Kaydırak Seti">
+                    <div class="card-body">
+                        <h5 class="card-title">Renkli Yapı Blokları Oyun Evi & Kaydırak Seti</h5>
+                        <p class="card-text">₺2.499</p>
+                        <a class="btn btn-primary rounded-pill" href="@Url.Action("Product1","Home")">Ürünü İncele</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 rounded-4">
+                    <img src="/images/toystore/product2.jpg" class="card-img-top rounded-top-4" alt="Peluş Arkadaşlar Hediye Seti">
+                    <div class="card-body">
+                        <h5 class="card-title">Peluş Arkadaşlar Hediye Seti</h5>
+                        <p class="card-text">₺799</p>
+                        <a class="btn btn-primary rounded-pill" href="@Url.Action("Product2","Home")">Ürünü İncele</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 rounded-4">
+                    <img src="/images/toystore/product3.jpg" class="card-img-top rounded-top-4" alt="Montessori Duyusal & İstifleme Oyun Seti (Gökkuşağı)">
+                    <div class="card-body">
+                        <h5 class="card-title">Montessori Duyusal & İstifleme Oyun Seti (Gökkuşağı)</h5>
+                        <p class="card-text">₺999</p>
+                        <a class="btn btn-primary rounded-pill" href="@Url.Action("Product3","Home")">Ürünü İncele</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 rounded-4">
+                    <img src="/images/toystore/product4.jpg" class="card-img-top rounded-top-4" alt="Pembe Ahşap Görünümlü Oyuncak Mutfak">
+                    <div class="card-body">
+                        <h5 class="card-title">Pembe Ahşap Görünümlü Oyuncak Mutfak</h5>
+                        <p class="card-text">₺3.499</p>
+                        <a class="btn btn-primary rounded-pill" href="@Url.Action("Product4","Home")">Ürünü İncele</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 rounded-4">
+                    <img src="/images/toystore/product5.jpg" class="card-img-top rounded-top-4" alt="Uzaktan Kumandalı Off-Road Canavar Kamyon">
+                    <div class="card-body">
+                        <h5 class="card-title">Uzaktan Kumandalı Off-Road Canavar Kamyon</h5>
+                        <p class="card-text">₺2.299</p>
+                        <a class="btn btn-primary rounded-pill" href="@Url.Action("Product5","Home")">Ürünü İncele</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 rounded-4">
+                    <img src="/images/toystore/product6.jpg" class="card-img-top rounded-top-4" alt="Pembe Oyuncak Otobüs Oyun Seti">
+                    <div class="card-body">
+                        <h5 class="card-title">Pembe Oyuncak Otobüs Oyun Seti</h5>
+                        <p class="card-text">₺1.899</p>
+                        <a class="btn btn-primary rounded-pill" href="@Url.Action("Product6","Home")">Ürünü İncele</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

@@ -1,0 +1,29 @@
+@{
+    ViewData["Title"] = "Montessori Duyusal Oyun Seti (Gökkuşağı)";
+    var name = "Montessori Duyusal Oyun Seti (Gökkuşağı)";
+    var price = "₺1.149";
+    var image = "/images/toystore/product3.jpg";
+}
+
+<div class="container mt-5">
+    <a class="btn btn-secondary mb-3" href="@Url.Action("Index","Home")">← Geri</a>
+
+    <div class="row g-4">
+        <div class="col-md-6">
+            <img src="@image" class="img-fluid rounded" alt="@name">
+        </div>
+
+        <div class="col-md-6">
+            <h1 class="mb-2">@name</h1>
+            <h4 class="text-muted">@price</h4>
+
+            <p class="mt-3">Renkli halka ve küplerle dizme, eşleme ve kavrama çalışmaları için zengin içerik. Duyusal keşif ve ince motor becerilerini destekler.</p>
+
+            <ul class="mt-3">
+                <li><strong>Yaş:</strong> 2+</li>
+                <li><strong>İçerik:</strong> Dizme halkaları, boncuklu oyuncaklar, ahşap aktiviteler</li>
+                <li><strong>Fayda:</strong> İnce motor, dikkat, el-göz koordinasyonu</li>
+            </ul>
+        </div>
+    </div>
+</div>
